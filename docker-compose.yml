@@ -1,0 +1,17 @@
+# Local Redis for development — backs rate limiting and the response cache.
+#
+#   docker compose up -d
+#
+# Pair with USE_LOCAL_REDIS=true and REDIS_URL=redis://localhost:6379 in
+# .env.local (see .env.example).
+services:
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
