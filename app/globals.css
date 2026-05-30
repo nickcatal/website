@@ -1,8 +1,13 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #333333;
+  --background: #f6f2e9;
+  --foreground: #3a352c;
+  --heading: #26221b;
+  --link: #2f7280;
+  --link-hover: #21525c;
+  --accent: #a9802d;
+  --accent-soft: #faf4e4;
 }
 
 html {
@@ -12,6 +17,78 @@ html {
 body {
   background: var(--background);
   color: var(--foreground);
+  line-height: 1.6;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
     "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Editorial serif (loaded in app/layout.tsx) for the name + section headings. */
+.font-display {
+  font-family: var(--font-display), Georgia, "Times New Roman", serif;
+}
+
+/* Restores element styling that Tailwind's preflight strips, scoped to the rewritten-bio container. */
+.rewritten-bio > :last-child {
+  margin-bottom: 0;
+}
+.rewritten-bio p {
+  margin-bottom: 1.2em;
+}
+.rewritten-bio strong {
+  font-weight: 600;
+  color: var(--heading);
+}
+.rewritten-bio em {
+  font-style: italic;
+}
+.rewritten-bio a {
+  color: var(--link);
+  text-decoration: underline;
+}
+.rewritten-bio a:hover {
+  color: var(--link-hover);
+}
+.rewritten-bio ul,
+.rewritten-bio ol {
+  margin-bottom: 1.2em;
+  padding-left: 1.5rem;
+}
+.rewritten-bio ul {
+  list-style: disc;
+}
+.rewritten-bio ol {
+  list-style: decimal;
+}
+.rewritten-bio li {
+  margin-bottom: 0.25em;
+}
+.rewritten-bio h1,
+.rewritten-bio h2,
+.rewritten-bio h3 {
+  margin: 1em 0 0.4em;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--heading);
+}
+.rewritten-bio h1 {
+  font-size: 1.4em;
+}
+.rewritten-bio h2 {
+  font-size: 1.2em;
+}
+.rewritten-bio h3 {
+  font-size: 1.05em;
+}
+.rewritten-bio blockquote {
+  margin-bottom: 1.2em;
+  border-left: 2px solid #d8ccb2;
+  padding-left: 1rem;
+  font-style: italic;
+  color: #6b6253;
+}
+.rewritten-bio code {
+  border-radius: 4px;
+  background: #efe7d3;
+  padding: 0.1em 0.3em;
+  font-size: 0.9em;
 }
