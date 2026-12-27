@@ -115,6 +115,13 @@ just a cache miss); rate limiting fails **closed in production** (it never
 silently disables protection) and degrades to "allow with a warning" in
 development.
 
+### Pages for Pupscotch
+
+`/pupscotch/privacy` and `/pupscotch/support` belong to the game Pupscotch. They
+are plain HTML files in `public/pupscotch/`, outside the layout, because the
+privacy policy promises no cookies and no analytics. The App Store links to
+both, so their addresses must not change.
+
 ### Analytics
 
 PostHog handles both web analytics and LLM observability, and it's entirely
