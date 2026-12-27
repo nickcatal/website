@@ -118,9 +118,9 @@ development.
 ### Pages for Pupscotch
 
 `/pupscotch/privacy` and `/pupscotch/support` belong to the game Pupscotch. They
-are plain HTML files in `public/pupscotch/`, outside the layout, because the
-privacy policy promises no cookies and no analytics. The App Store links to
-both, so their addresses must not change.
+are plain HTML files in `public/pupscotch/`, outside the layout. The App Store
+links to both, so their addresses must not change. The policy names the
+website's analytics services: if those change, change the policy too.
 
 ### Analytics
 

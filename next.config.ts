@@ -6,8 +6,7 @@ const nextConfig: NextConfig = {
 
   async rewrites() {
     return [
-      // Pupscotch's privacy policy promises no cookies and no analytics, so its
-      // pages are plain files in public/ that never go through the root layout.
+      // Pupscotch's privacy policy and help page are plain files in public/.
       {
         source: "/pupscotch/:page(privacy|support)",
         destination: "/pupscotch/:page/index.html",
