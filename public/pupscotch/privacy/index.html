@@ -57,9 +57,10 @@ footer { margin-top: 3rem; padding-top: 1.25rem; padding-bottom: 3rem; border-to
 <h2>What stays on your device</h2>
 <p>The game saves these on your device:</p>
 <ul>
-<li>your name and face in the game, if you chose any, and names you gave the dogs</li>
-<li>your settings, your progress and games you left in the middle</li>
-<li>whose name you hid and whom you blocked: a random number for each of them, and for a blocked player also the face and the date. Their names aren't saved</li>
+<li>your name in the game and the face you picked, if any, and names you gave the dogs. If the game learns that you are under 18, it deletes your name</li>
+<li>your settings, your progress and games you left in the middle. For a game with friends, that includes random numbers of their devices, but not their names</li>
+<li>whether Apple has told the game your age range before, and when a request last went without an answer. The answer itself isn't saved, see <a href="#names">Names and age</a></li>
+<li>whose name you hid and whom you blocked: a random number for each of them, and for a blocked player also the face, the dog and the date. Their names aren't saved</li>
 <li>in the widgets, when you last tapped a dog</li>
 </ul>
 <p>If you back up your device, Apple's backup can include them. You can change or remove your name at any time in the game, under Settings, Name and Face. Deleting the app deletes everything it saved on the device.</p>
@@ -68,7 +69,7 @@ footer { margin-top: 3rem; padding-top: 1.25rem; padding-bottom: 3rem; border-to
 <p>So that devices recognize each other, the game makes up two random numbers. They aren't made from your name, your account or your device, and we never receive them.</p>
 <ul>
 <li><strong>One for your device.</strong> It tells devices apart during a game, also when the game had to restart. Devices nearby can see it. After a day it is replaced the next time the game starts, unless you are just going back to a game. It isn't part of a backup.</li>
-<li><strong>One for your copy of the game.</strong> It stays the same until you delete the app, and can be part of a backup. It lets somebody who blocked you or hid your name keep it that way. It is sent encrypted, and only to devices you play with.</li>
+<li><strong>One for your copy of the game.</strong> It stays the same until you delete the app, and can be part of a backup. It lets somebody who blocked you or hid your name keep it that way. It is sent encrypted, and only to people you play with or ask to play.</li>
 </ul>
 <p>To notice when its data has moved to another device, the game also looks at an identifier that iOS gives to apps from the same maker. It never leaves your device.</p>
 
@@ -76,22 +77,43 @@ footer { margin-top: 3rem; padding-top: 1.25rem; padding-bottom: 3rem; border-to
 <p>If you have allowed Local Network, your device tells other devices close by, or on the same Wi-Fi, that you are there. It does so while Battle is open in the game. They can see:</p>
 <ul>
 <li>the random number for your device, and a code that only people you have played with can recognize. It changes together with that number</li>
-<li>the face and the dog you chose</li>
+<li>the face you picked and your dog</li>
 <li>how many people play on your device, how many more can join, whether a battle is on, random numbers of the game you are in, and which version of Pupscotch you have</li>
-<li>your name, but only if names are allowed for you, see <a href="#names">Names and age</a></li>
+<li>your name, if you typed one, unless names are off for you, see <a href="#names">Names and age</a></li>
 </ul>
-<p><strong>This much isn't encrypted, so any device on the same Wi-Fi could read it.</strong> Don't use your full name. If you leave the name empty, none is sent.</p>
+<p><strong>This much isn't encrypted, so any device on the same Wi-Fi could read it.</strong> So don't use your full name. If you leave the name empty, none is sent, and you go by your dog, as in "Ruthie's Human."</p>
 <p>Everything else that devices tell each other during a game is encrypted and goes straight from one to the other. We never receive it. You can take back the permission in the Settings app, under Pupscotch, Local Network.</p>
 
 <h2>Playing with people far away</h2>
-<p>This uses Game Center, a service from Apple. Your moves, your face, your dog and, if allowed, your name reach the people you play with through Apple's service. We don't receive any of it, and the game doesn't save anything from your Game Center account. <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a> applies to Game Center.</p>
+<p>This uses Game Center, a service from Apple. Your moves, the face you picked, your dog and, if you typed one and names aren't off for you, your name reach the people you play with through Apple's service. We don't receive any of it, and the game doesn't save anything from your Game Center account. You need Game Center only for this, not for anything else in the game. <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a> applies to Game Center.</p>
 
 <h2 id="names">Names and age</h2>
-<p>Names that players type are only for adults. On your device, the game asks Game Center whether you are signed in, whether your account is marked as underage, and whether Screen Time limits communication. Your name is sent, and you see the names of others, only if you are signed in and neither of the other two is the case. If the game can't tell, it treats you as underage.</p>
-<p>The game doesn't ask for your age or date of birth. The answer from Game Center stays on your device.</p>
+<p>You can type a name for the game, up to 12 letters. You don't have to. If you do, <strong>other people see it without any further question</strong>:</p>
+<ul>
+<li>people nearby who have Pupscotch open at Battle, also people you don't know, even before you play together</li>
+<li>people you ask to play, and people you play with, nearby or through Game Center</li>
+</ul>
+<p>Names are turned off, both your own and those of others, if the game learns one of these:</p>
+<ul>
+<li>Apple says that you are under 18, or that a parent has limited whom you may communicate with</li>
+<li>you are signed in to Game Center, and your account there is marked as underage or limited</li>
+</ul>
+<p>The game asks Apple for your age range where the law makes apps ask, for example in California and Texas. It asks soon after it starts, on one of its menu pages, or when you open With Friends. Depending on where you are, your device asks you first whether to share it. If Apple has given the game your age range before, the game asks again later. Otherwise it doesn't ask how old you are.</p>
+<p><strong>If the game gets no answer, names stay on.</strong> That is so if you say no, if there is no internet, or if the game never asked. Your name can also be sent for a short time before an answer arrives.</p>
+<p>The answer is kept only while the game is running. The game doesn't save it and sends it to nobody, not to us either. It is used only to decide about names.</p>
+
+<h2 id="parents">For parents</h2>
+<p>If you don't want your child's name to be seen, or your child to see the names of others:</p>
+<ul>
+<li>Open Settings in the game, then Name and Face, and leave the name empty. Then none is sent. Your child can still see the names of others.</li>
+<li>Sign in to Game Center with your child's own account. If it is marked as underage, all names are off in the game.</li>
+<li>To keep others from finding your child's device nearby, open the Settings app, then Pupscotch, and turn off Local Network.</li>
+<li>Screen Time can block multiplayer games in Game Center. Then nobody can play with your child online.</li>
+</ul>
+<p>There is no chat, and nobody can send pictures or links. Rude names are filtered, but no filter finds everything. Any name can be hidden or reported, and players can be blocked. The <a href="../support/#people">help page</a> says how.</p>
 
 <h2>Children</h2>
-<p>We don't knowingly collect personal data from children. If you are a parent and think that we have, for example in an email, write to us and we delete it.</p>
+<p>The game sends us no data, from children or anybody else. If you are a parent and think that we have, for example in an email, write to us and we delete it.</p>
 
 <h2>If you write to us</h2>
 <p>If you send us an email, we get your address and what you wrote. If you report a name in the game, your mail app opens with the name, the date and the version of the game. You can change it before you send it, and nothing is sent without you.</p>
